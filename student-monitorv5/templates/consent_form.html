@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>学生监控系统 - 知情同意</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://cdn.staticfile.org/twitter-bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="consent-container">
+        <h2>学生知情同意书</h2>
+
+        <div class="consent-content">
+            <p>欢迎参与本教育研究项目。在使用本系统前，请仔细阅读以下内容：</p>
+
+            <h3>项目说明</h3>
+            <p>本项目旨在通过分析学生的编程行为数据，研究编程学习过程中的认知状态与情绪变化，从而提供更有效的学习支持。</p>
+
+            <h3>数据收集</h3>
+            <p>本系统将收集以下类型的数据：</p>
+            <ul>
+                <li>鼠标操作数据（移动轨迹、点击行为等）</li>
+                <li>键盘输入数据（按键记录、输入节奏等）</li>
+                <li>情绪状态数据（通过定期情绪量表收集）</li>
+            </ul>
+
+            <h3>数据用途</h3>
+            <p>收集的数据仅用于：</p>
+            <ul>
+                <li>编程学习过程中的情绪状态判断</li>
+                <li>学习认知状态诊断与分析</li>
+                <li>优化学习支持系统功能</li>
+            </ul>
+
+            <h3>数据保护</h3>
+            <p>我们将严格保护您的个人数据隐私，所有数据将进行匿名化处理，仅用于研究目的，不会泄露给第三方。</p>
+
+            <div class="consent-buttons">
+                <form method="POST" action="{{ url_for('consent') }}">
+                    <button type="submit" name="consent" value="agree" class="btn btn-primary">我已阅读并同意</button>
+                    <button type="submit" name="consent" value="disagree" class="btn btn-danger">不同意</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .consent-container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 30px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .consent-content {
+            margin: 20px 0;
+            line-height: 1.6;
+        }
+
+        .consent-content h3 {
+            margin-top: 20px;
+            color: #2c3e50;
+        }
+
+        .consent-buttons {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .consent-buttons button {
+            margin: 0 10px;
+            padding: 10px 30px;
+            font-size: 16px;
+        }
+    </style>
+</body>
+</html>

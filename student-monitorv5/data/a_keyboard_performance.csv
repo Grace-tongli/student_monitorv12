@@ -1,0 +1,2 @@
+start_time,end_time,duration_sec,total_keypresses,median_ikd,p95_ikd,mad,auto_correction_rate,space_rate,backspace_count,space_count,caps_lock_count,special_key_count,special_key_rate,key_sequence_file
+2025-10-27 10:01:11,2025-10-27 10:01:23,12.31,25,0.201,0.733,0.159,0.16,0.04,4,1,0,7,0.28,key_seq_a_16a897963cd1c06b.csv

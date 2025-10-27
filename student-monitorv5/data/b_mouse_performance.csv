@@ -1,0 +1,2 @@
+start_time,end_time,duration_sec,move_entropy,effective_path_ratio,avg_speed,acceleration_variance,total_distance,click_count,scroll_count,left_right_click_ratio,double_click_count,scroll_up_ratio,still_time_ratio,click_interval_median
+2025-10-24 11:23:51,2025-10-24 11:24:00,8.42,2.156,0.0713,856.1,239429749281.3966,7210.48,1,0,1,0,0,-0.0,0

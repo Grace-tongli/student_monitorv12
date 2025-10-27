@@ -1,0 +1,13 @@
+timestamp,event_type,key,duration
+2025-10-24 10:27:53.645393,press,shift,
+2025-10-24 10:27:54.159217,press,shift,
+2025-10-24 10:27:54.189575,press,shift,
+2025-10-24 10:27:54.218976,press,shift,
+2025-10-24 10:27:54.239898,release,shift,0.021
+2025-10-24 10:28:33.813398,press,ctrl_l,
+2025-10-24 10:28:34.322115,press,ctrl_l,
+2025-10-24 10:28:34.347727,release,ctrl_l,0.026
+2025-10-24 10:29:07.608806,press,backspace,
+2025-10-24 10:29:07.770302,release,backspace,0.161
+2025-10-24 10:29:08.610146,press,backspace,
+2025-10-24 10:29:08.756274,release,backspace,0.146
